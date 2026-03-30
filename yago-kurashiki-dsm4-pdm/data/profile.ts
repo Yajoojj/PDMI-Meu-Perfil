@@ -4,9 +4,9 @@ export const userProfile: User = {
   name: "Yago Kurashiki",
   username: "Yajoojj",
   bio: "Sou um desenvolvedor apaixonado por criar soluções limpas e escaláveis. Meu foco atual é dominar a integração entre interfaces modernas e backends robustos.",
-  followers: 120,
-  following: 80,
-  repositories: 15,
+  followers: 16,
+  following: 18,
+  repositories: 29,
 
 
   avatar: require('../assets/images/ykimg.png'),
